@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Credentials — NEVER commit these
+gmail_credentials.json
+token.json
+.env
+
+# Pipeline output
+output/
+
+# OS
+.DS_Store
+Thumbs.db
